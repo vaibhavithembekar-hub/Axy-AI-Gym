@@ -6,7 +6,7 @@ published_at: 2026-05-22
 
 # Round-Trip Optimizer
 
-You're routing a delivery driver who must visit every city in a region exactly once and return to the starting depot. Given the pairwise distances between cities, find the minimu  m total distance of any such round trip.
+You're routing a delivery driver who must visit every city in a region exactly once and return to the starting depot. Given the pairwise distances between cities, find the minimum total distance of any such round trip.
 
 ## Input
 
